@@ -3,7 +3,7 @@ from flask_cors import CORS
 import pandas as pd
 import re
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='.')
 CORS(app)  # Enable CORS for all routes
 
 def simplify_product_name(name):
@@ -21,7 +21,7 @@ def simplify_product_name(name):
 
 # Load and process data
 def load_data():
-    df = pd.read_csv("superstore_data.csv", encoding="ISO-8859-1")
+    df = pd.read_excel("Superstore.xlsx")
     df['Order Date'] = pd.to_datetime(df['Order Date'])
     df['Profit Margin (%)'] = (df['Profit'] / df['Sales']) * 100
     # Simplify product names

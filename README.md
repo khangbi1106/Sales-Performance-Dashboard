@@ -1,14 +1,11 @@
 # Sales Performance Dashboard
 
 ## Overview
-"""
 This project analyzes sales data to identify trends, top-performing products, regions, and other key metrics.
 The goal is to provide actionable insights for improving sales performance and profitability.
 The final deliverable is an interactive dashboard that visualizes the data and highlights key findings.
-"""
 
 ## Dataset
-"""
 The dataset used for this project is the Superstore Dataset, which contains sales, profit, and customer data for a fictional retail store.
 It includes the following columns:
 - Order ID
@@ -23,17 +20,14 @@ It includes the following columns:
 - Order Date
 
 The dataset can be downloaded from Kaggle: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
-"""
 
 ## Tools Used
-"""
-- Data Cleaning and Analysis: Excel, Python (Pandas, NumPy)
-- Visualization: Tableau, Power BI, or Python (Matplotlib, Seaborn, Plotly)
-- Dashboard Creation: Tableau, Power BI, or Python (Dash)
-"""
+- Data cleaning and analysis: Python (pandas)
+- Charts: Matplotlib, Seaborn
+- Dashboard: Flask and Chart.js
+
 
 ## Key Metrics
-"""
 The dashboard focuses on the following metrics:
 1. Total Sales: Sum of all sales.
 2. Total Profit: Sum of all profits.
@@ -43,10 +37,8 @@ The dashboard focuses on the following metrics:
 6. Monthly/Quarterly Sales Trends: Line chart showing sales over time.
 7. Top-Performing Products: List of top 5 products by sales.
 8. Customer Segmentation: Sales by customer segment (e.g., Corporate, Home Office, Consumer).
-"""
 
 ## Steps
-"""
 1. Data Cleaning:
    - Handled missing values and removed duplicates.
    - Formatted columns (e.g., dates, currency).
@@ -61,49 +53,38 @@ The dashboard focuses on the following metrics:
    - Combined visualizations into an interactive dashboard.
 
 4. Dashboard Creation:
-   - Built the dashboard using Tableau, Power BI, or Python (Dash).
-   - Added filters and interactivity for a user-friendly experience.
-"""
+   - Built the dashboard with Flask and Chart.js.
 
 ## Insights
-"""
-- Top-Performing Region: The Northeast region generated the highest sales.
-- Lowest Profit Margin: The Furniture category had the lowest profit margin.
-- Seasonality: Sales peaked during the holiday season (Q4).
-- Customer Segment: Corporate customers contributed the most to total sales.
-"""
+- Top-Performing Region: The West region generated the highest sales ($725K).
+- Lowest Profit Margin: The Furniture category had the lowest profit margin (2.5%).
+- Seasonality: Sales were highest in Q4.
+- Customer Segment: Consumer customers contributed the most to total sales ($1.16M).
 
 ## How to Use the Dashboard
-"""
-1. Filters:
-   - Use the region, product category, and time period filters to explore specific data.
-2. Interactivity:
-   - Hover over charts to see detailed information.
-   - Click on elements to drill down into specific metrics.
-"""
+```bash
+pip install flask flask-cors pandas openpyxl
+python app.py
+```
+
+Open http://127.0.0.1:5000 and hover over the charts for details.
+
 
 ## Files in This Repository
-"""
-- superstore_data.csv: The dataset used for the analysis.
-- sales_dashboard.twb or sales_dashboard.pbix: The Tableau or Power BI dashboard file.
-- sales_analysis.ipynb: Jupyter Notebook containing the Python code for data cleaning, analysis, and visualization (if applicable).
-- README.md: This file.
-"""
+- Superstore.xlsx: the dataset
+- app.py: Flask app that calculates the metrics
+- index.html: the dashboard page
+- sales_analysis.py: data cleaning and charts
+
 
 ## Future Improvements
-"""
 - Incorporate real-time data for live updates.
 - Add predictive analytics to forecast future sales.
 - Include more granular customer insights (e.g., customer lifetime value).
-"""
 
 ## Author
-"""
 Long Hoang Khang Bi
 longkhang1106@gmail.com
-"""
 
 ## License
-"""
 This project is licensed under the MIT License. See the LICENSE file for details.
-"""

@@ -1,8 +1,8 @@
 # sales_analysis.py
 import pandas as pd
 
-# Load the CSV file
-df = pd.read_csv(r"C:\Users\LENOVO\Downloads\SalesDashboard\superstore_data.csv", encoding="ISO-8859-1")
+# Load the Excel file
+df = pd.read_excel("Superstore.xlsx")
 
 # Basic Cleaning
 # 1. Handle missing values

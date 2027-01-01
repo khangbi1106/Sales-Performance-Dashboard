@@ -144,7 +144,7 @@
                         labels: Object.keys(data.top_products),
                         datasets: [{
                             label: 'Top Products by Sales',
-                            data: Object.values(data.top_products),
+                            data: Object.values(data.top_products).map(p => p.sales),
                             backgroundColor: '#e74c3c'
                         }]
                     },
@@ -163,4 +163,4 @@
             .catch(error => console.error('Error:', error));
     </script>
 </body>
-</html> 
+</html> 
